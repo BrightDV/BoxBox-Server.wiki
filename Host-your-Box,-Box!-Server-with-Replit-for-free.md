@@ -1,7 +1,7 @@
 ## Host your Box, Box! Server with Replit for free
 > The following guide is to set up a server without any fee and forever (or at least, a lot of time).
 
-- Go to [Replit](https://replit.com) and login. If you don't have an account yet, you can create one with a disposable email.
+- Go to [Replit](https://replit.com) and log in. If you don't have an account yet, you can create one with a disposable email.
 - Go to [my REPL](https://replit.com/@BrightDV/boxbox-server) and click on "Fork it" (top right corner).
 - Click on the big green button at the top named "Run".
 - A sort of webview should appear on the right. You can copy the URL to your clipboard for the next steps.
